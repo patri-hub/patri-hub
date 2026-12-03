@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=9B90E8&center=true&vCenter=true&width=700&lines=%C2%A1Bienvenidx+a+mi+perfil+de+GitHub!"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=5db39d&center=true&vCenter=true&width=700&lines=%C2%A1Bienvenidx+a+mi+perfil+de+GitHub!"/>
 </p>
 
 ---
@@ -26,7 +26,7 @@
 </table>
 
   <details>
-    <summary><b>¿Qué estoy estudiando actualmente?</b></summary>
+    <summary><b>¿Qué estoy aprendiendo actualmente?</b></summary>
     <ul>
       <li><b>Java & Spring Boot:</b> Creación de APIs REST y lógica orientada a objetos.</li>
       <li><b>Arquitectura:</b> Principios de software limpio y microservicios.</li>
@@ -48,6 +48,13 @@
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
 
 ---
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=patri-hub&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=patri-hub&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+--- 
 
 ### 💬 Contacto 
 
