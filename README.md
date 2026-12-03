@@ -47,13 +47,6 @@
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
 
----
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=patri-hub&theme=tokyonight" alt="Detalles del perfil" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=patri-hub&theme=tokyonight" alt="Lenguajes por repositorio" />
-</p>
-
 --- 
 
 ### 💬 Contacto 
