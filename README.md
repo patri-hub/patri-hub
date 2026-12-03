@@ -10,7 +10,7 @@
   <tr>
     <td valign="top" width="60%">
      <p>
-      Vengo del ámbito social (Trabajo Social y Sociología) y di el salto a la tecnología movida por la curiosidad de entender cómo funcionan los sistemas por dentro y crear cosas chulas. Actualmente estoy explorando el mundo del desarrollo web, entusiasmada por aprender cosas nuevas cada día y probando pequeños procesos desde cero.
+      Soy una desarrolladora web junior que viene del ámbito social (Trabajo Social y Sociología). Di el salto a la tecnología movida por la curiosidad de entender cómo funcionan los sistemas por dentro y crear cosas chulas. Actualmente estoy profundizando en frontend y backend, entusiasmada por aprender cosas nuevas cada día y probando pequeños procesos desde cero.
     </p>
     <p>
       Entiendo el aprendizaje como un proceso, sin atajos ni fórmulas mágicas. Para mí, el desarrollo de software no va solo de memorizar sintaxis o acumular herramientas, sino de cultivar una mentalidad profundamente disciplinada. Creo firmemente en el trabajo constante, el esfuerzo diario y la resiliencia: programar es, en esencia, aprender a convivir con la incertidumbre, descomponer la complejidad y encontrar satisfacción en la resolución metódica de cada reto. 
