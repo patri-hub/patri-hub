@@ -50,8 +50,8 @@
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=patri-hub&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=patri-hub&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=patri-hub&theme=tokyonight" alt="Detalles del perfil" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=patri-hub&theme=tokyonight" alt="Lenguajes por repositorio" />
 </p>
 
 --- 
